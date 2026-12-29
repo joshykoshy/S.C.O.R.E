@@ -1,5 +1,7 @@
 # S.C.O.R.E (Systematic Cognitive Observation and Recognition Engine)
 
+![S.C.O.R.E: cognitive screening from what you answer and how you type](docs/cover.png)
+
 > An intuitive, multi-modal Mini Mental State Examination (MMSE) platform for neurocognitive screening powered by semantic analysis and behavioral biometrics.
 
 ---
