@@ -2,13 +2,17 @@
 
 ![S.C.O.R.E: cognitive screening from what you answer and how you type](docs/cover.png)
 
-> An intuitive, multi-modal Mini Mental State Examination (MMSE) platform for neurocognitive screening powered by semantic analysis and behavioral biometrics.
+Memory tests are usually done on paper and scored by hand. We built a web version that scores what a person answers and also looks at how they type, because hesitation and typing errors can carry useful signs too.
+
+I am a co-author of the paper. I worked on the project with [Mayank Tadepalli](https://github.com/mayankt411), who wrote the code in this repository, and our co-authors.
+
+S.C.O.R.E is a research prototype. It is not a medical device and does not give a diagnosis.
 
 ---
 
-## 🔬 Research Publication
+## Research Publication
 
-This repository implements the assessment platform and machine learning framework introduced in the following peer-reviewed research paper:
+This is the code for our paper:
 
 - **Title:** *S.C.O.R.E: A Multi-Modal Artificial Intelligence Framework for Neurocognitive Assessment via Semantic Analysis and Behavioral Biometrics*
 - **Conference:** [2026 7th International Conference on Bio-engineering for Smart Technologies (BioSMART)](https://ieeexplore.ieee.org/xpl/conhome/11597967/proceeding)
@@ -17,14 +21,14 @@ This repository implements the assessment platform and machine learning framewor
 
 ---
 
-## 🌐 Live Demo
+## Live Demo
 
-The application is deployed and publicly accessible on Hugging Face Spaces:
-👉 **[Launch S.C.O.R.E Live Demo](https://mt411-score-ai.hf.space/)**
+You can try it on Hugging Face Spaces:
+**[Launch S.C.O.R.E Live Demo](https://mt411-score-ai.hf.space/)**
 
 ---
 
-## 📖 Overview
+## Overview
 
 The **Mini-Mental State Examination (MMSE)** is a 30-point clinical questionnaire widely utilized to measure cognitive impairment and track changes across time in conditions such as Alzheimer’s disease and dementia. Early and accessible cognitive screening is vital for timely clinical intervention, yet traditional paper-based administrations can be labor-intensive and susceptible to subjective evaluation.
 
@@ -32,7 +36,7 @@ The **Mini-Mental State Examination (MMSE)** is a 30-point clinical questionnair
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 - **Standardized Multi-Domain MMSE Assessment**: Dynamic assessment battery spanning core cognitive domains — *Orientation*, *Visual & Language Analysis*, *Focus & Discrimination*, *Linguistic Complexity*, *Memory Encoding*, *Attention & Calculation*, *Recall*, and *Executive Function*.
 - **Semantic & Fuzzy Scoring Engine**: Evaluates free-text answers using cosine similarity over Sentence-BERT (`all-MiniLM-L6-v2`) embeddings with sequence-matching fallbacks (`SequenceMatcher`) for typo tolerance, multi-word corrections, and recall sets.
@@ -45,7 +49,7 @@ The **Mini-Mental State Examination (MMSE)** is a 30-point clinical questionnair
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Backend & Machine Learning
 - **Framework:** [FastAPI](https://fastapi.tiangolo.com/) (Asynchronous REST API & Web Server)
@@ -64,7 +68,7 @@ The **Mini-Mental State Examination (MMSE)** is a 30-point clinical questionnair
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 ### 1. System Interface (Landing Page)
 ![System Interface](images/system_interface.png)
@@ -83,7 +87,7 @@ The **Mini-Mental State Examination (MMSE)** is a 30-point clinical questionnair
 
 ---
 
-## 🚀 Setup & Installation
+## Setup & Installation
 
 ### Prerequisites
 - Python 3.10+ (Python 3.11 / 3.12 supported)
@@ -91,7 +95,7 @@ The **Mini-Mental State Examination (MMSE)** is a 30-point clinical questionnair
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/mayankt411/S.C.O.R.E.git
+git clone https://github.com/joshykoshy/S.C.O.R.E.git
 cd S.C.O.R.E
 ```
 
@@ -124,7 +128,7 @@ Open your browser and navigate to **`http://localhost:8000`** to launch the asse
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 S.C.O.R.E/
@@ -160,6 +164,6 @@ S.C.O.R.E/
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the [MIT License](LICENSE).
